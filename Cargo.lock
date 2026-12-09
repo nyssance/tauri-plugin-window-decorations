@@ -2239,7 +2239,7 @@ dependencies = [
 
 [[package]]
 name = "tauri-plugin-window-decorations"
-version = "0.1.6"
+version = "0.1.7"
 dependencies = [
  "anyhow",
  "raw-window-handle",
